@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Helioscope",
+      "hasCanvas": true,
+      "bodyTextLen": 602,
+      "bodyTextHash": "681c1d0e72e14003aba96444c4c318ee1cc020774217471701552c85728a1ed5",
+      "bodyTextPrefix": "Interactive model of the Sun and eight planets. Pause time, chan",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Helioscope",
+      "hasCanvas": true,
+      "bodyTextLen": 436,
+      "bodyTextHash": "e5384c24f9de3cedb2834ddc1074e592386aa4b9147f4ed724870461dae27fb5",
+      "bodyTextPrefix": "Interactive model of the Sun and eight planets. Pause time, chan",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
